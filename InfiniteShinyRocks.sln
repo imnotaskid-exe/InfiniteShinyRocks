@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfiniteShinyRocks", "InfiniteShinyRocks\InfiniteShinyRocks.csproj", "{3F24E9E2-7E0F-4418-95FE-A2B77C3482DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F24E9E2-7E0F-4418-95FE-A2B77C3482DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F24E9E2-7E0F-4418-95FE-A2B77C3482DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F24E9E2-7E0F-4418-95FE-A2B77C3482DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F24E9E2-7E0F-4418-95FE-A2B77C3482DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
